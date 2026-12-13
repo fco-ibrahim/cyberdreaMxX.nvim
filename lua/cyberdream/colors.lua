@@ -22,18 +22,18 @@
 local M = {}
 
 M.default = {
-    bg = "#16181a",
+    bg = "#000000",
     bg_alt = "#1e2124",
     bg_highlight = "#3c4048",
-    fg = "#ffffff",
+    fg = "#ff0000",
     grey = "#7b8496",
-    blue = "#5ea1ff",
+    blue = "#0000ff",
     green = "#5eff6c",
     cyan = "#5ef1ff",
-    red = "#ff6e5e",
-    yellow = "#f1ff5e",
+    red = "#ffffff",
+    yellow = "#fff400",
     magenta = "#ff5ef1",
-    pink = "#ff5ea0",
+    pink = "#ff00ff",
     orange = "#ffbd5e",
     purple = "#bd5eff",
 }
